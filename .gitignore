@@ -1,0 +1,16 @@
+# Data (not redistributed)
+*.csv
+
+# Generated outputs
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
